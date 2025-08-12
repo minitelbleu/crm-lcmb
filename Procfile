@@ -3,5 +3,5 @@
 # application code is available without having to check it directly into
 # the repository. The src directory will be created when the tarball
 # is extracted.
-web: bash -c "if [ ! -d src ]; then tar -xzf crm-lcmb-deploy.tar.gz -C .; fi && gunicorn --bind 0.0.0.0:$PORT src.main:app"
+web: bash -c "if [ ! -d src ]; then tar -xzf crm-lcmb-deploy.tar.gz -C .; fi && gunicorn --worker-tmp-dir /dev/shm wsgi:lllcccmmmbbbcccrrrmmm"
 
